@@ -11,14 +11,14 @@
       "button": {
         "label": "অফার",
         "url": "https://photocard.aminul.dev/",
-        "style": "blue"
+        "style": "yellow"
       },
       "placements": [
         "home"
       ],
       "active": true,
       "createdAt": "2026-12-23T17:18:15Z",
-      "expiresAt": "2026-12-25T17:19:48Z"
+      "expiresAt": "2026-12-25T17:20:43Z"
     }
   ]
 }
