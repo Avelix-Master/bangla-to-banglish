@@ -1,1 +1,25 @@
-{"sponsors":[]}
+{
+  "sponsors": [
+    {
+      "id": "s1798047354322",
+      "title": "gg",
+      "description": "vbh",
+      "mediaType": "image",
+      "imageUrl": "https://raw.githubusercontent.com/Avelix-Master/bangla-to-banglish/main/sponsors/1798047354322.jpg",
+      "videoUrl": "",
+      "thumbnailUrl": "",
+      "button": {
+        "label": "offer now",
+        "url": "https://www.facebook.com/al.noman.islam.598744",
+        "style": "yellow"
+      },
+      "placements": [
+        "home"
+      ],
+      "active": true,
+      "showAgainAfterClose": true,
+      "createdAt": "2026-12-23T17:35:54Z",
+      "expiresAt": null
+    }
+  ]
+}
