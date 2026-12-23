@@ -1,1 +1,30 @@
-{"notices":[{"id":"welcome-v5","title":"বাংলা টু বাংলিশ v5.0-তে স্বাগতম 🎉","body":"নতুন আপডেট এসেছে! এখন হেডারে নোটিশের ঘণ্টা, সহজ ফিডবেক আর আরো সুন্দর ডিজাইন। অ্যাপটি ভালো লাগলে বন্ধুদের শেয়ার করুন।","imageUrl":"https://raw.githubusercontent.com/Avelix-Master/bangla-to-banglish/main/logo.png","buttons":[{"label":"GitHub পেজ দেখুন","url":"https://github.com/Avelix-Master/bangla-to-banglish"}],"popup":true,"createdAt":"2026-12-23T22:10:00+06:00","expiresAt":""}]}
+{
+  "notices": [
+    {
+      "id": "n1798048823123",
+      "title": "bb",
+      "body": "hj",
+      "imageUrl": "",
+      "buttons": [],
+      "popup": false,
+      "createdAt": "2026-12-23T18:00:23Z",
+      "expiresAt": "2026-12-24T18:00:23Z"
+    },
+    {
+      "id": "welcome-v5",
+      "title": "বাংলা টু বাংলিশ v5.0-তে স্বাগতম 🎉",
+      "body": "নতুন আপডেট এসেছে! এখন হেডারে নোটিশের ঘণ্টা, সহজ ফিডবেক আর আরো সুন্দর ডিজাইন। অ্যাপটি ভালো লাগলে বন্ধুদের শেয়ার করুন।",
+      "imageUrl": "https://raw.githubusercontent.com/Avelix-Master/bangla-to-banglish/main/logo.png",
+      "buttons": [
+        {
+          "label": "GitHub পেজ দেখুন",
+          "url": "https://github.com/Avelix-Master/bangla-to-banglish",
+          "style": "blue"
+        }
+      ],
+      "popup": true,
+      "createdAt": "2026-12-23T22:10:00+06:00",
+      "expiresAt": ""
+    }
+  ]
+}
