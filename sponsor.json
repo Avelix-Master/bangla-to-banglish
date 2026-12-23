@@ -14,11 +14,12 @@
         "style": "yellow"
       },
       "placements": [
-        "home"
+        "home",
+        "popup"
       ],
       "active": true,
       "createdAt": "2026-12-23T17:18:15Z",
-      "expiresAt": "2026-12-25T17:20:43Z"
+      "expiresAt": "2026-12-25T17:22:17Z"
     }
   ]
 }
